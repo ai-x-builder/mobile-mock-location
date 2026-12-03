@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mock Location on Physical Phones"
+  short_description: "Mock or restore location on iPhone, Android, and HarmonyOS"
+  default_prompt: "Use $mobile-mock-location to set the connected phone's mock location to Kunming."
